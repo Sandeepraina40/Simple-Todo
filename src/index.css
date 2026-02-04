@@ -1,0 +1,36 @@
+/* Global styles: always keep a darker background */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #f9fafb; /* light text */
+  background-color: #020617; /* dark navy */
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* center horizontally */
+  align-items: flex-start; /* keep content near the top */
+  padding-top: 3rem; /* space from very top edge */
+  background: radial-gradient(circle at top, #0f172a 0, #020617 55%, #000 100%);
+}
+
+a {
+  color: #6366f1;
+}
+
+a:hover {
+  color: #818cf8;
+}
